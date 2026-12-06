@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planly | Simple Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <a class="brand" href="#">planly<span>.</span></a>
+      <p class="eyebrow">SIMPLE, FLEXIBLE PLANS</p>
+      <h1>Choose the plan<br>that <span>works for you.</span></h1>
+      <p class="subtitle">Straightforward pricing for every stage of your journey.</p>
+      <div class="billing-control" aria-label="Billing period">
+        <span id="monthly-label" class="selected-label">Monthly</span>
+        <button id="billing-toggle" class="switch" type="button" role="switch" aria-checked="false" aria-label="Switch to yearly billing"><span></span></button>
+        <span id="yearly-label">Yearly</span>
+        <span class="save-badge">SAVE 20%</span>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="price-card">
+        <p class="plan-kicker">FOR GETTING STARTED</p><h2>Starter</h2>
+        <p class="plan-description">The essentials to organise your work.</p>
+        <div class="price"><span class="currency">₹</span><span class="amount" data-month="499" data-year="399">499</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button" href="mailto:hello@example.com?subject=Starter%20plan">Choose Starter</a>
+        <div class="features-title">WHAT'S INCLUDED</div>
+        <ul><li>✓ 1 workspace</li><li>✓ Basic task management</li><li>✓ Email support</li><li>✓ Essential reports</li><li>✓ Community access</li></ul>
+      </article>
+
+      <article class="price-card featured">
+        <div class="popular-badge">MOST POPULAR</div>
+        <p class="plan-kicker">FOR GROWING TEAMS</p><h2>Pro</h2>
+        <p class="plan-description">More tools to help you do your best work.</p>
+        <div class="price"><span class="currency">₹</span><span class="amount" data-month="999" data-year="799">999</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button" href="mailto:hello@example.com?subject=Pro%20plan">Choose Pro</a>
+        <div class="features-title">EVERYTHING IN STARTER, PLUS</div>
+        <ul><li>✓ 5 workspaces</li><li>✓ Advanced task tools</li><li>✓ Priority email support</li><li>✓ Detailed analytics</li><li>✓ Team collaboration</li></ul>
+      </article>
+
+      <article class="price-card">
+        <p class="plan-kicker">FOR BIGGER AMBITIONS</p><h2>Team</h2>
+        <p class="plan-description">Powerful features for teams at scale.</p>
+        <div class="price"><span class="currency">₹</span><span class="amount" data-month="1999" data-year="1599">1999</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button" href="mailto:hello@example.com?subject=Team%20plan">Choose Team</a>
+        <div class="features-title">EVERYTHING IN PRO, PLUS</div>
+        <ul><li>✓ Unlimited workspaces</li><li>✓ Advanced team controls</li><li>✓ Dedicated support</li><li>✓ Custom reports</li><li>✓ Priority feature access</li></ul>
+      </article>
+    </section>
+    <p class="footnote">All prices are sample project prices in Indian Rupees. Yearly prices show the monthly equivalent and are billed annually.</p>
+    <footer>© 2026 Planly. Demo pricing page created for a frontend project.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
